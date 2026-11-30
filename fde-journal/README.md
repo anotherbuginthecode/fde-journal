@@ -87,3 +87,7 @@ All file formats are in `references/workspace.md`.
 - Scanned PDFs without a text layer are skipped.
 - Very large repositories take a long time to read; the repo-analyst works from history and structure, not every file.
 - The redaction check only knows the terms you give it. Spend five minutes on `redact.txt`.
+
+## License
+
+MIT, see `LICENSE` in this folder.
