@@ -44,3 +44,7 @@ fde-journal/            the skill
 Contributor notes are in [`CLAUDE.md`](CLAUDE.md).
 
 Never use this repository as your own workspace: keep client projects and your case studies in a separate folder.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE).

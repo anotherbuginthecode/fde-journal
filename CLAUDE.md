@@ -4,7 +4,7 @@ This repository is the **source** of the `fde-journal` Agent Skill. You are work
 
 ## Rules for changes
 
-1. **Only `fde-journal/` ships.** Anything a user needs at runtime lives inside it. The repository holds nothing else but this file, the README and the `.gitignore`.
+1. **Only `fde-journal/` ships.** Anything a user needs at runtime lives inside it. The repository holds nothing else but this file, the README, the LICENSE and the `.gitignore`.
 2. **The skill is self-contained.** Nothing inside `fde-journal/` may depend on this file, on `.claude/`, or on paths outside the skill folder. Paths in skill files are relative to the skill folder, or to the user's workspace when they say so.
 3. **One source of truth per contract.** File formats live in `references/workspace.md`, hard rules in `references/rules.md`, style in `references/style.md`, banned words in `scripts/banned-words.txt`. Point to them; never restate them elsewhere.
 4. **No personal or client data.** No real names, emails, client names, internal URLs or credentials anywhere in the repo. Examples use invented names and `.example` domains.
