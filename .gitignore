@@ -1,15 +1,22 @@
-# Client material never leaves this machine.
-# Only the anonymized output of each project is tracked.
-projects/*/*
-!projects/*/out/
-!projects/_example/
-!projects/_example/**
-
-# Belt and braces: these must never be committed, wherever they end up
+# Source repository of the fde-journal skill.
+# Never put client material or your own case studies here: use a separate
+# workspace folder (see README.md). These rules are a safety net.
+projects/
+portfolio/
+.fde-journal/
+/fde-journal.yaml
 **/redact.txt
+**/pseudonyms.tsv
 **/pseudonyms.yaml
 **/project.local.yaml
-**/inputs/
 **/work/
+**/inputs/
+
+# The fictional demo project ships with the skill.
+!fde-journal/examples/demo/project/
+!fde-journal/examples/demo/project/redact.txt
+!fde-journal/examples/demo/project/project.local.yaml
+!fde-journal/examples/demo/project/work/
+!fde-journal/examples/demo/project/inputs/
 
 .DS_Store
