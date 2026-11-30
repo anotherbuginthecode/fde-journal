@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/cover.svg" alt="FDE Journal: past client projects, turned into short, anonymized case studies" width="100%">
+</p>
+
 # FDE Journal
 
 An Agent Skill that turns past client projects into short, anonymized case studies written from a Forward Deployed Engineer point of view.

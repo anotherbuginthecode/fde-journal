@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">FDE Journal</title>
+  <desc id="desc">Agent skill that turns past client projects (proposal, technical annex, git repository) into short, anonymized case studies.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.75" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#64748B"/>
+    </marker>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .card { fill: #111C2F; stroke: #334155; stroke-width: 1.5; }
+      .label { fill: #E2E8F0; font-size: 16px; font-weight: 600; }
+      .wire { fill: none; stroke: #475569; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="400" rx="20" fill="#0B1220"/>
+  <rect width="1280" height="400" rx="20" fill="url(#dots)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#glow)"/>
+
+  <!-- left: title block -->
+  <text x="72" y="112" class="mono" font-size="14" letter-spacing="3" fill="#5EEAD4">AGENT SKILL</text>
+  <text x="72" y="188" class="sans" font-size="68" font-weight="700" fill="#F8FAFC">FDE Journal</text>
+  <text x="72" y="238" class="sans" font-size="24" fill="#CBD5E1">Past client projects, turned into short,</text>
+  <text x="72" y="270" class="sans" font-size="24" fill="#CBD5E1">anonymized case studies.</text>
+
+  <g class="sans" font-size="14" fill="#E2E8F0">
+    <rect x="72" y="306" width="146" height="34" rx="17" fill="#162033" stroke="#334155"/>
+    <text x="145" y="328" text-anchor="middle">Plan vs reality</text>
+    <rect x="228" y="306" width="158" height="34" rx="17" fill="#162033" stroke="#334155"/>
+    <text x="307" y="328" text-anchor="middle">Evidence-tagged</text>
+    <rect x="396" y="306" width="212" height="34" rx="17" fill="#162033" stroke="#334155"/>
+    <text x="502" y="328" text-anchor="middle">Two-step anonymization</text>
+  </g>
+
+  <!-- right: pipeline -->
+  <!-- sources -->
+  <g class="sans">
+    <rect x="700" y="96" width="150" height="56" rx="10" class="card"/>
+    <g stroke="#94A3B8" stroke-width="1.6" fill="none">
+      <path d="M718 110 h14 l6 6 v22 h-20 z"/>
+      <path d="M723 124 h10 M723 130 h10"/>
+    </g>
+    <text x="750" y="130" class="label">Proposal</text>
+
+    <rect x="700" y="172" width="150" height="56" rx="10" class="card"/>
+    <g stroke="#94A3B8" stroke-width="1.6" fill="none">
+      <rect x="718" y="186" width="20" height="28" rx="2"/>
+      <path d="M723 194 h10 M723 200 h10 M723 206 h6"/>
+    </g>
+    <text x="750" y="206" class="label">Annex</text>
+
+    <rect x="700" y="248" width="150" height="56" rx="10" class="card"/>
+    <g stroke="#94A3B8" stroke-width="1.6" fill="none">
+      <circle cx="722" cy="264" r="3.5"/>
+      <circle cx="722" cy="288" r="3.5"/>
+      <circle cx="736" cy="272" r="3.5"/>
+      <path d="M722 267.5 v17 M736 275.5 c0 8 -14 6 -14 9"/>
+    </g>
+    <text x="750" y="282" class="label">Git history</text>
+  </g>
+
+  <!-- wires into the story step -->
+  <path class="wire" d="M850 124 C 884 124, 878 184, 908 184"/>
+  <path class="wire" d="M850 200 L 904 200" marker-end="url(#arrow)"/>
+  <path class="wire" d="M850 276 C 884 276, 878 216, 908 216"/>
+
+  <!-- story step -->
+  <rect x="908" y="164" width="132" height="72" rx="12" fill="#0F2A2A" stroke="#2DD4BF" stroke-width="1.8"/>
+  <text x="974" y="195" text-anchor="middle" class="sans label">Interview</text>
+  <text x="974" y="217" text-anchor="middle" class="sans" font-size="14" fill="#99F6E4">+ story</text>
+
+  <!-- check: shield -->
+  <path class="wire" d="M1040 200 L 1060 200" marker-end="url(#arrow)"/>
+  <g transform="translate(1064 178)">
+    <path d="M18 0 L36 7 V22 C36 34 28 41 18 45 C8 41 0 34 0 22 V7 Z" fill="#0F2A2A" stroke="#2DD4BF" stroke-width="2"/>
+    <path d="M10 22 L16 28 L27 16" fill="none" stroke="#5EEAD4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path class="wire" d="M1100 200 L 1120 200" marker-end="url(#arrow)"/>
+
+  <!-- output document -->
+  <g>
+    <path d="M1124 140 H1196 L1216 160 V262 H1124 Z" fill="#F8FAFC"/>
+    <path d="M1196 140 V160 H1216" fill="#CBD5E1"/>
+    <g stroke="#94A3B8" stroke-width="3" stroke-linecap="round">
+      <path d="M1138 172 H1184"/>
+      <path d="M1138 186 H1202"/>
+      <path d="M1138 200 H1196"/>
+    </g>
+    <g fill="none" stroke="#0EA5A4" stroke-width="2">
+      <rect x="1138" y="212" width="18" height="12" rx="2"/>
+      <rect x="1176" y="212" width="18" height="12" rx="2"/>
+      <rect x="1157" y="236" width="18" height="12" rx="2"/>
+      <path d="M1156 218 H1176 M1166 224 V236"/>
+    </g>
+    <rect x="1140" y="268" width="62" height="22" rx="11" fill="#14532D"/>
+    <text x="1171" y="283" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#86EFAC">PASS</text>
+    <text x="1170" y="314" text-anchor="middle" class="mono" font-size="13" fill="#94A3B8">case-study.md</text>
+  </g>
+</svg>
