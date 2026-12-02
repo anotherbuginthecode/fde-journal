@@ -20,6 +20,8 @@ It reads three kinds of local material: the proposal (what the customer was prom
 
 Copy the `fde-journal` folder into your agent's skills folder. For Claude Code: `~/.claude/skills/fde-journal/` for all your projects, or `.claude/skills/fde-journal/` inside one workspace.
 
+In Claude Code you can also install it as part of the [anotherbuginthecode](https://github.com/anotherbuginthecode/skills) plugin, which installs all of that marketplace's skills: `/plugin marketplace add anotherbuginthecode/skills`, then `/plugin install anotherbuginthecode@anotherbuginthecode`. The commands then start with `/anotherbuginthecode:fde-journal` instead of `/fde-journal`.
+
 ## Quick start
 
 Create an empty folder for your case studies, open your agent there and run:

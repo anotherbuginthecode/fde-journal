@@ -32,6 +32,15 @@ cp -R fde-journal/fde-journal ~/.claude/skills/
 
 Then, in an empty folder for your case studies: `/fde-journal init demo`.
 
+Or, in Claude Code, as part of the [anotherbuginthecode](https://github.com/anotherbuginthecode/skills) plugin, which installs all of that marketplace's skills:
+
+```
+/plugin marketplace add anotherbuginthecode/skills
+/plugin install anotherbuginthecode@anotherbuginthecode
+```
+
+The command is then `/anotherbuginthecode:fde-journal`, for example `/anotherbuginthecode:fde-journal init demo`.
+
 ## Repository layout
 
 ```
